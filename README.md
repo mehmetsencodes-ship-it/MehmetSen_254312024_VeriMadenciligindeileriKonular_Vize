@@ -1,4 +1,5 @@
 # Kredi kartı temerrüdü ve olağandışı ödeme davranışı (· Proje 1)
+Video Linki: https://drive.google.com/file/d/1wnUPTszyV60AWXYiaad8zDkxWbLLpzCx/view?usp=drive_link
 
 > · Veri Madenciliğinde İleri Konular · 2026–2027 Güz · Üsküdar Üniversitesi
 > Bu dosya grubun GitHub deposunun ana sayfasıdır.
