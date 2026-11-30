@@ -1,4 +1,4 @@
-# Kredi kartı temerrüdü ve olağandışı ödeme davranışı (BIL545 · Proje 1)
+# Kredi kartı temerrüdü ve olağandışı ödeme davranışı (· Proje 1)
 
 > · Veri Madenciliğinde İleri Konular · 2026–2027 Güz · Üsküdar Üniversitesi
 > Bu dosya grubun GitHub deposunun ana sayfasıdır.
